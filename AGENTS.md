@@ -2,6 +2,34 @@
 
 Use this guide when planning, implementing, reviewing, or packaging an application intended to run on FreeBSD. A feature request describes an outcome; it does not decide the product behavior, platform support, safety, or evidence needed to call the work complete.
 
+## Coordinate before creating another application
+
+The community exists to help people with related problems build and maintain fewer, better applications together. Before proposing a new repository or starting a substantial application:
+
+- Read the organization [project catalog](PROJECTS.md), search its repositories and open issues, and look for existing FreeBSD ports or applications that solve a nearby problem.
+- Start with the shared [application idea form](https://github.com/r-FreeBSD/.github/issues/new?template=application_idea.yml). Describe the user problem and workflow, related projects you found, and what is genuinely different. “I am not sure” is a useful answer; maintainers can help research and route the idea.
+- Prefer joining, improving, documenting, or splitting work with an existing project when it can serve the need. A different implementation is justified when it serves a meaningfully different user, workflow, technical constraint, or maintenance boundary; explain that difference in the proposal.
+- Discuss scope and ownership with interested contributors before creating a competing repository. Keep the catalog updated as projects form, merge, pause, or become unmaintained.
+
+Do not treat the catalog as proof that no similar software exists. It is a community index; check upstream and the FreeBSD package collection as well.
+
+## Licenses and code provenance
+
+FreeBSD is distributed under permissive BSD licensing, but the FreeBSD source tree is not one blanket license. The FreeBSD Project documents that each individual source file has its own copyright and license, and its ports and documentation have separate licensing guidance. **Check the exact file's copyright, SPDX identifier, and license text before copying, modifying, or redistributing it.** A directory, project name, or operating-system license summary does not establish the terms for every file.
+
+- Preserve copyright notices, license text, attribution, and required NOTICE files. Keep a record of the source and license for imported code, dependencies, fonts, icons, screenshots, and other assets. Do not use material with unclear origin or terms until they are resolved.
+- Check licenses of dependencies and their transitive components for your intended use and distribution. “Open source,” “BSD,” or “permissive” does not mean “no conditions.” Some licenses require notices or source offers; some impose reciprocal source obligations or restrict combinations. Ask maintainers for help when obligations or compatibility are unclear.
+- Choose the project license before accepting outside contributions and explain it in the README and contribution guide. Use an SPDX identifier in source files where practical. Do not change a license or imply that contributors granted rights they did not grant.
+- New repositories created from the community starter use **MIT** by default. The starter offers only **MIT**, **Apache-2.0**, **BSD-2-Clause**, and **BSD-3-Clause** as community choices. MIT and BSD-2-Clause are short permissive licenses; BSD-3-Clause adds a non-endorsement condition; Apache-2.0 has additional terms, including express patent provisions and notice requirements. Read the chosen license before selecting it, and replace the starter LICENSE in the same change when choosing another option. Do not combine license texts or invent a variation.
+
+This is practical project guidance, not a determination of legal compatibility. If you cannot establish the provenance or obligations of code or an asset, pause that reuse and ask for review.
+
+## Issue tracking for feature requests
+
+When a user explicitly asks to track a feature request or backlog item, first search the repository's open issues for an equivalent request. If none exists, create an issue using the repository's feature request template and record the user's problem, desired workflow, related work, relevant security/accessibility boundaries, and observable acceptance criteria. Mark unknowns as unknown instead of inventing decisions. Share the issue link with the user. An issue records a proposal for discussion; it does not promise implementation or change scope without user agreement. Never put credentials, private data, or security vulnerability details in a public issue.
+
+
+
 ## Start with the user and the product
 
 Before coding, write down:
