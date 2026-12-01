@@ -1,13 +1,15 @@
 # Contributing
 
-Welcome. You can contribute an idea, a question, documentation, a small fix, or a complete application. Experience is not a prerequisite. Be clear about what you know, what you tried, and where you would like help.
+Welcome. You can contribute an idea, a question, documentation, a small fix, or a complete application. Experience is not a prerequisite. The [getting started guide](GETTING_STARTED.md) explains the basics in plain language.
 
 ## Before starting
 
-- Read the project's README and any repository-specific `AGENTS.md` or contribution guide.
+- Read the project's README and any repository-specific AGENTS.md or contribution guide.
 - For a substantial change, open an issue or discussion first so the scope and intended behavior can be agreed before you invest time.
+- Before proposing a new application, check the [project catalog](PROJECTS.md), organization repositories and issues, and FreeBSD packages. If related work exists, ask whether you can join or improve it. Otherwise, use the [application idea form](https://github.com/r-FreeBSD/.github/issues/new?template=application_idea.yml) and explain what is different about the user problem or workflow. It is fine to ask for help with this research.
+- New repositories should use the [FreeBSD app repository template](https://github.com/r-FreeBSD/freebsd-app-template). It includes AGENTS.md, starter folders, a feature request issue form, and an MIT license by default.
 - Say which FreeBSD release, architecture, desktop, and installation method you are targeting. If you have not checked these yet, say so.
-- Check the project's license and dependency guidance before copying code or adding dependencies. Do not submit code or assets whose origin or license is unclear.
+- Check the project's license and dependency guidance before copying code or adding dependencies. FreeBSD source files have individual licensing; inspect the exact file and preserve its notices. Do not submit code or assets whose origin or license is unclear.
 
 ## Make a useful contribution
 
