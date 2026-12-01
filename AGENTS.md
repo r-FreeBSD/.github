@@ -37,6 +37,18 @@ Turn the request into a short acceptance checklist that a user or reviewer can o
 
 Keep the design proportional to the task. Reuse the codebase's established components and error handling. Preserve existing file formats, command-line interfaces, settings, and user data unless a migration is part of the request and has a tested recovery path. Do not silently overwrite, discard, or expose user data.
 
+## Keep code small, clear, and deliberate
+
+- Read the code you will touch and trace its callers, data flow, and existing tests before editing. Fix a shared root cause where possible instead of adding workarounds at each call site.
+- Make the smallest complete change that satisfies the user-visible need. Follow existing project patterns and use dependencies or helpers already present before adding new ones.
+- Prefer direct, readable control flow, clear names, and focused functions. Avoid clever shortcuts, speculative options, wrappers, layers, or abstractions that do not solve a current requirement.
+- Keep validation, error handling, security, accessibility, and data-safety requirements even when they take more code. Do not trade correctness for fewer lines.
+- Keep unrelated cleanup and rewrites out of feature changes. Update the callers, tests, documentation, and packaging that the change actually affects.
+- Add comments to explain a non-obvious reason or constraint, not to narrate what the code already says. If a shortcut has a known limitation, document that limit and when it should be revisited.
+- Before handing off, review the diff as a reader: can someone understand what changed, why it changed, how failures behave, and what evidence supports it?
+
+
+
 ## Security and privacy are product requirements
 
 Treat files, network responses, command arguments, environment variables, IPC messages, and imported settings as untrusted input. Validate them at the boundary, bound sizes and time, and return useful errors instead of crashing or hanging.
