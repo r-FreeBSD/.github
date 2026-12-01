@@ -14,8 +14,36 @@ These tools overlap in places but work at different layers. The goal is to find 
 | [CBSD](https://github.com/cbsd/cbsd) | Broader cross-platform VM and container framework; supports bhyve as well as jails and other engines. | Wider orchestration scope than a single-host VM manager; compare desired workflow before proposing overlapping features. | README lists FreeBSD with bhyve and jail support, among other platforms. |
 | [Sylve](https://github.com/AlchemillaHQ/Sylve) | FreeBSD infrastructure management interface covering bhyve, jails, ZFS, networking, and related operations. | Broad administration scope; review its requirements and security model before comparing individual features. | README states FreeBSD 15.0 or newer for its current version. |
 | [bhyvemgr](https://github.com/alonsobsd/bhyvemgr) | FreePascal/Lazarus GUI and client/server application for creating and managing bhyve VMs. | Desktop-oriented workflow; repository README says the client/server design began with v2.0.0. | README states amd64 and aarch64. |
-| [bmd](https://github.com/yuichiro-naito/bmd) | Daemon that starts and controls bhyve processes from VM configuration files; leaves bridge and disk-image policy to the administrator. | Narrower lifecycle daemon; coordinate around startup and configuration needs rather than assuming it is a full VM manager. | FreeBSD project; confirm supported releases from current README and ports. |
+| [bmd](https://github.com/yuichiro-naito/bmd) | Daemon that starts and controls bhyve processes from VM configuration files; leaves bridge and disk-image policy to the administrator. | Narrower lifecycle daemon; coordinate around startup and configuration needs rather than assuming it is a full VM manager. | FreeBSD-targeted; supported releases need confirmation. |
 | [BVCP / bhyve-webadmin](https://github.com/DaVieS007/bhyve-webadmin) | Web control panel with CLI and API for managing bhyve VMs. | README describes a “Community Free-Of-Charge Edition” and restricts modification and redistribution; review its terms before reuse or contribution. | README states FreeBSD 13.4 or newer and amd64. |
+
+## Other workflows where projects can fit together
+
+These are starting points for collaboration, not claims that the projects are interchangeable or should be merged. A useful outcome may be shared formats, interoperability, upstream contributions, a migration path, or a clearer end-to-end user workflow.
+
+### Jails and application deployment
+
+- [Bastille](https://github.com/BastilleBSD/bastille) automates deployment and management of FreeBSD jails and containerized applications.
+- [AppJail](https://github.com/DtxdF/AppJail) provides portable jails, application deployment, networking, and related jail workflows.
+- [CBSD](https://github.com/cbsd/cbsd) manages jails and multiple virtualization engines through a broader orchestration framework.
+
+People need to go from creating an isolated environment to deploying, networking, updating, backing up, and recovering an application. Maintainers could compare the overlapping parts, document how to move or contribute workloads across tools, and identify shared templates or compatibility tests where each project agrees.
+
+### ZFS and NAS administration
+
+- [WebZFS](https://github.com/webzfs/webzfs) describes pool, dataset, snapshot, replication, performance, and disk-health management.
+- [dumpstore](https://github.com/langerma/dumpstore) describes NAS workflows spanning ZFS, disk health, datasets, and NFS/SMB/iSCSI sharing.
+- [zfdash](https://github.com/ad4mts/zfdash) offers desktop and web interfaces for common ZFS pool, dataset, volume, snapshot, and encryption tasks.
+
+A complete storage workflow can span disk health, pool and dataset management, snapshots and replication, shares, permissions, monitoring, and recovery. The projects could compare which pieces are mature, where integrations or shared safety practices would help, and how users can move between them without rebuilding the same management screens independently.
+
+### Building, publishing, and installing packages
+
+- [Poudriere](https://github.com/freebsd/poudriere) builds and tests FreeBSD packages in isolated jails and creates repositories.
+- [pkg](https://github.com/freebsd/pkg) installs and manages packages from local or remote repositories.
+- [OctoPkg](https://github.com/aarnt/octopkg) provides a Qt graphical front end for searching, installing, removing, and updating packages with pkg.
+
+These tools already cover different steps of one path: build and test software, publish a repository, then help users discover and install packages. Possible community work includes beginner-friendly setup guidance, clearer handoffs from build results to repository configuration, and better shared testing of that complete path. Preserve each tool's purpose and upstream ownership.
 
 ## Suggest an existing project
 
