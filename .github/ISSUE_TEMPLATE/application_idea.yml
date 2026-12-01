@@ -1,0 +1,35 @@
+name: Application idea
+description: Propose an application or a substantial new capability.
+title: "[Idea]: "
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: "Rough ideas are welcome. You do not need a complete design; describe the problem and we can work through details together."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Who has what problem?
+      description: Describe the people and task this would help.
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What should the main workflow look like?
+      description: What should a user be able to do from start to finish?
+  - type: textarea
+    id: platform
+    attributes:
+      label: FreeBSD target
+      description: Releases, architectures, desktop environments, or package method, if known.
+  - type: textarea
+    id: data-security
+    attributes:
+      label: Data, permissions, and security questions
+      description: What data might it read or store? Does it need network access or privileged actions? It is fine to say you are unsure.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Existing tools or alternatives
+      description: What have you tried or considered?
