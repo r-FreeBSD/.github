@@ -31,5 +31,10 @@ body:
   - type: textarea
     id: alternatives
     attributes:
-      label: Existing tools or alternatives
-      description: What have you tried or considered?
+      label: Related applications and projects
+      description: What did you find in the r-FreeBSD catalog, organization repositories, FreeBSD packages, or elsewhere? Links are useful. If you are unsure, say so and we can help look.
+  - type: textarea
+    id: difference
+    attributes:
+      label: What is different about this problem or workflow?
+      description: Could an existing project be extended or joined? What user, workflow, technical constraint, or maintenance need might call for separate work?
