@@ -61,3 +61,10 @@ Review is collaborative. Maintainers should explain requested changes, separate 
 ## Ready to merge
 
 Maintainers decide whether a change fits the project and has enough evidence for its risk. Security-sensitive changes, privileged operations, data migrations, and release claims need careful review. If a check cannot be performed, document the gap and do not claim it passed. Small documentation or exploratory contributions should not be burdened with unrelated release gates.
+
+
+## Bringing an existing app into the organization
+
+An app can collaborate with r-FreeBSD without being transferred. Check the [project catalog](PROJECTS.md) and repositories for related work, then open an [application idea](https://github.com/r-FreeBSD/.github/issues/new?template=application_idea.yml) with the repository URL, purpose, current license, ownership or transfer authority, and the collaboration or hosting help you want. Discuss whether the best fit is collaboration, catalog listing, or an organization transfer.
+
+Do not transfer a repository until its current owners and organization maintainers agree on ownership, access, maintainers, and timing. Preserve Git history, license and attribution notices, and contributor rights. Before a transfer, plan the effects on repository URLs, releases, packages, CI, secrets, integrations, and any active contributor work. If ownership or license permission is unclear, pause the transfer and ask for review.
