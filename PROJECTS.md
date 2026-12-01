@@ -2,11 +2,20 @@
 
 This community-maintained index helps people find related work and collaborators before creating another application. Projects may live in r-FreeBSD or in any other repository; a listing does not mean r-FreeBSD owns, maintains, or endorses that project. This is not a complete list of FreeBSD software. Also search the [organization repositories](https://github.com/orgs/r-FreeBSD/repositories) and [FreeBSD packages](https://www.freshports.org/).
 
-## Applications
+## Bhyve virtualization tools
 
-| Project | Problem and users | Status and collaboration needs | Supported FreeBSD targets |
+The projects below were found in an initial GitHub scan on 2026-11-30. This is a starting point for comparison, not a complete survey, security review, or endorsement. Descriptions summarize their repository pages; check current maintenance, supported releases, license terms, and actual behavior with project maintainers before relying on them.
+
+These tools overlap in places but work at different layers. The goal is to find shared user needs and help people contribute to suitable existing projects. This list does not mean all projects should merge into one codebase.
+
+| Project | What it does (as described by its repository) | Status / collaboration notes | FreeBSD targets stated by project |
 | --- | --- | --- | --- |
-| _No projects listed yet. Use the application idea form to suggest an existing project or propose a new one._ | | | |
+| [vm-bhyve](https://github.com/freebsd/vm-bhyve) | Shell-based, low-dependency bhyve VM manager with VM, switch, and storage workflows. | Main upstream repository; check its current release and contribution guidance. | README says support follows FreeBSD's supported-release lifecycle; check the current release notes. |
+| [CBSD](https://github.com/cbsd/cbsd) | Broader cross-platform VM and container framework; supports bhyve as well as jails and other engines. | Wider orchestration scope than a single-host VM manager; compare desired workflow before proposing overlapping features. | README lists FreeBSD with bhyve and jail support, among other platforms. |
+| [Sylve](https://github.com/AlchemillaHQ/Sylve) | FreeBSD infrastructure management interface covering bhyve, jails, ZFS, networking, and related operations. | Broad administration scope; review its requirements and security model before comparing individual features. | README states FreeBSD 15.0 or newer for its current version. |
+| [bhyvemgr](https://github.com/alonsobsd/bhyvemgr) | FreePascal/Lazarus GUI and client/server application for creating and managing bhyve VMs. | Desktop-oriented workflow; repository README says the client/server design began with v2.0.0. | README states amd64 and aarch64. |
+| [bmd](https://github.com/yuichiro-naito/bmd) | Daemon that starts and controls bhyve processes from VM configuration files; leaves bridge and disk-image policy to the administrator. | Narrower lifecycle daemon; coordinate around startup and configuration needs rather than assuming it is a full VM manager. | FreeBSD project; confirm supported releases from current README and ports. |
+| [BVCP / bhyve-webadmin](https://github.com/DaVieS007/bhyve-webadmin) | Web control panel with CLI and API for managing bhyve VMs. | README describes a “Community Free-Of-Charge Edition” and restricts modification and redistribution; review its terms before reuse or contribution. | README states FreeBSD 13.4 or newer and amd64. |
 
 ## Suggest an existing project
 
