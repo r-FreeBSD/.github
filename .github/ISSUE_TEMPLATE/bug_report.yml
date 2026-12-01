@@ -1,0 +1,47 @@
+name: Bug report
+description: Report something that does not work as expected.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping. It is okay if you cannot fill in every detail; say what you know and what you tried. Do not include passwords, private data, or security vulnerabilities here."
+  - type: input
+    id: project-version
+    attributes:
+      label: Project and version
+      description: Include a release, package version, or commit if known.
+    validations:
+      required: true
+  - type: input
+    id: freebsd
+    attributes:
+      label: FreeBSD version and architecture
+      placeholder: "For example, FreeBSD 14.x amd64"
+  - type: input
+    id: desktop
+    attributes:
+      label: Desktop or session
+      description: If relevant, name the desktop, display server, and toolkit.
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      value: "1.\n2.\n3."
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Relevant logs or screenshots
+      description: Remove usernames, tokens, private paths, and personal data before sharing.
