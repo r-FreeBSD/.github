@@ -8,6 +8,7 @@ This is a beginner-friendly community: contributors do not need to arrive knowin
 
 ## Included
 
+- [Getting started](GETTING_STARTED.md): plain-language guide for contributors who are new to programming or GitHub.
 - [Contributing](CONTRIBUTING.md): how to propose work and get useful review.
 - [Code of Conduct](CODE_OF_CONDUCT.md): expected community behavior and reporting.
 - [Security policy](SECURITY.md): private vulnerability reporting.
