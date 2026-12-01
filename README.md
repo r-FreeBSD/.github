@@ -17,6 +17,7 @@ New to programming or GitHub? That is okay. Start by describing what you need in
 - **I have an idea:** [Tell us what problem you want to solve](https://github.com/r-FreeBSD/.github/issues/new?template=application_idea.yml). “I’m not sure yet” is a fine starting point.
 - **I’m new here:** Follow the [getting started guide](GETTING_STARTED.md) for simple explanations and ways to help without coding.
 - **I want to find an app:** Browse the [project catalog](PROJECTS.md) and [organization repositories](https://github.com/orgs/r-FreeBSD/repositories). If something looks related, ask how you can join in.
+- **I want to discuss or collaborate:** Join [r-FreeBSD Discussions](https://github.com/r-FreeBSD/community/discussions) to compare projects and find people working on related problems.
 - **I want to start a repository:** First talk through the idea with the community. When a separate project makes sense, use the [FreeBSD app template](https://github.com/r-FreeBSD/freebsd-app-template) for a ready-to-use starting layout.
 - **I already have an app:** You can collaborate without moving it. Read [how to bring an existing app to r-FreeBSD](GETTING_STARTED.md#bringing-an-existing-app-to-r-freebsd).
 - **I want to contribute or review:** Read [Contributing](CONTRIBUTING.md). Clear feedback and patient mentoring help everyone learn.
@@ -29,4 +30,4 @@ New repositories from our starter template use the **MIT License** by default, w
 
 ## Helpful links
 
-[Getting started](GETTING_STARTED.md) · [Project catalog](PROJECTS.md) · [Contributing](CONTRIBUTING.md) · [Application guidance](AGENTS.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security reporting](SECURITY.md)
+[Getting started](GETTING_STARTED.md) · [Project catalog](PROJECTS.md) · [Discussions](https://github.com/r-FreeBSD/community/discussions) · [Contributing](CONTRIBUTING.md) · [Application guidance](AGENTS.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security reporting](SECURITY.md)
