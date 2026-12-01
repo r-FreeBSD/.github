@@ -32,7 +32,7 @@ body:
     id: alternatives
     attributes:
       label: Related applications and projects
-      description: What did you find in the r-FreeBSD catalog, organization repositories, FreeBSD packages, or elsewhere? Links are useful. If you are unsure, say so and we can help look.
+      description: Add links to related apps from anywhere, including repositories outside r-FreeBSD. You can suggest an existing app for the catalog even if you are not proposing a new app or do not own it. If you are unsure what exists, say so and we can help look.
   - type: textarea
     id: difference
     attributes:
