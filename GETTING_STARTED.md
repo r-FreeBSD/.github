@@ -44,6 +44,16 @@ First talk through the idea and check whether existing work could serve the need
 
 FreeBSD code and other people's artwork or software can have different license terms. Do not assume that every file is covered by one license. The project guide explains how to check the exact file and keep its notices. If the terms are unclear, ask before copying it.
 
+
+
+## Bringing an existing app to r-FreeBSD
+
+Already have an app? You do not have to move it to share it or ask for collaborators. First check the [project catalog](PROJECTS.md) and repositories for related work. Then open an [application idea](https://github.com/r-FreeBSD/.github/issues/new?template=application_idea.yml) and include your repository link, what the app does, its current license, whether you own or can transfer it, and what kind of help or home you are looking for. The community can discuss collaboration, adding it to the catalog, or transferring it into the organization.
+
+Do not transfer the repository until the current owners and organization maintainers agree on ownership, access, maintainers, and any needed transition. A transfer is optional; keep control of your project if that is what you prefer. Before moving it, check contributor rights and every code or asset license, preserve history and notices, and plan for links, releases, packages, secrets, and automation. Ask for help if any step is unclear.
+
+
+
 ## What happens next?
 
 A maintainer or community member may ask a follow-up question, point you to related software, or suggest a small next step. It is okay if an idea changes as people learn more. The aim is to understand the problem together and make useful software people can maintain.# Getting started with r-FreeBSD
