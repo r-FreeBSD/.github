@@ -113,3 +113,10 @@ Report what was checked and where: source-level tests, Linux build, FreeBSD buil
 Keep changes focused. Before finishing, review the diff for unrelated edits, accidental secrets, generated files, license or attribution omissions, and changes to compatibility or stored data. Update user-facing help and packaging metadata when behavior or installation changes.
 
 In the handoff, summarize the user-visible change, important design decisions, checks actually run, FreeBSD versions or environments covered, and remaining limitations. A feature is ready when its intended workflow works safely on its stated target and the evidence supports the claims made about it.
+
+
+## Existing projects from other repositories
+
+- Suggest relevant FreeBSD apps from any repository for the community catalog, even when they are not hosted by r-FreeBSD. Share the repository link and a factual summary; do not imply affiliation or endorsement.
+- When projects overlap, compare their goals, working features, FreeBSD support, maintainers, and license terms. Help people contact maintainers and identify ways to contribute upstream or agree on a shared direction before proposing another implementation.
+- Do not copy, combine, transfer, or claim ownership of outside code without permission and license review. Keep projects separate when their maintainers choose to do so.
