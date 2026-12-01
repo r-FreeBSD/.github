@@ -18,6 +18,7 @@ New to programming or GitHub? That is okay. Start by describing what you need in
 - **I’m new here:** Follow the [getting started guide](GETTING_STARTED.md) for simple explanations and ways to help without coding.
 - **I want to find an app:** Browse the [project catalog](PROJECTS.md) and [organization repositories](https://github.com/orgs/r-FreeBSD/repositories). If something looks related, ask how you can join in.
 - **I want to start a repository:** First talk through the idea with the community. When a separate project makes sense, use the [FreeBSD app template](https://github.com/r-FreeBSD/freebsd-app-template) for a ready-to-use starting layout.
+- **I already have an app:** You can collaborate without moving it. Read [how to bring an existing app to r-FreeBSD](GETTING_STARTED.md#bringing-an-existing-app-to-r-freebsd).
 - **I want to contribute or review:** Read [Contributing](CONTRIBUTING.md). Clear feedback and patient mentoring help everyone learn.
 
 ## How we work
